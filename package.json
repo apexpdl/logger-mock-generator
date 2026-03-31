@@ -1,0 +1,29 @@
+{
+  "name": "logger-mock-generator",
+  "version": "0.1.0",
+  "description": "Scans test file import trees for console.log/warn/error and custom logger calls, then generates ready-to-paste vi.mock() blocks to silence them.",
+  "main": "src/generator.ts",
+  "type": "module",
+  "bin": {
+    "mock-gen": "src/generator.ts"
+  },
+  "scripts": {
+    "generate": "npx tsx src/generator.ts"
+  },
+  "keywords": [
+    "vitest",
+    "mock",
+    "logger",
+    "test-noise",
+    "codegen"
+  ],
+  "author": "Apex Poudel <apexpoudel@gmail.com>",
+  "license": "MIT",
+  "dependencies": {
+    "typescript": "^5.9.3"
+  },
+  "devDependencies": {
+    "tsx": "^4.21.0",
+    "vitest": "^3.1.0"
+  }
+}
